@@ -11425,5 +11425,44 @@
         "shortVal": 192183993
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "BTC": {
+      "price": 59773.2,
+      "top500": {
+        "longCount": 17,
+        "shortCount": 35,
+        "longVal": 182378298,
+        "shortVal": 369317484
+      }
+    },
+    "ETH": {
+      "price": 1678.1,
+      "top500": {
+        "longCount": 11,
+        "shortCount": 26,
+        "longVal": 93451321,
+        "shortVal": 222682364
+      }
+    },
+    "SOL": {
+      "price": 72.67,
+      "top500": {
+        "longCount": 11,
+        "shortCount": 22,
+        "longVal": 50347816,
+        "shortVal": 71862893
+      }
+    },
+    "HYPE": {
+      "price": 67.28,
+      "top500": {
+        "longCount": 23,
+        "shortCount": 39,
+        "longVal": 240167502,
+        "shortVal": 188773685
+      }
+    }
   }
 ]
